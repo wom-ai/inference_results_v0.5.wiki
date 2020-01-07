@@ -10,7 +10,7 @@ NV Power Mode: MAXN
 * [2020-01-07](#2020-01-07)
 
 ## 2020-01-07
-### Performance Only
+### Performance Only (C++)
 ```sh
 nvidia@nvidia:~/data/inference_results_v0.5/closed/NVIDIA (stereoboy)$ sh run_harness.sh 
 ---------------------
@@ -103,7 +103,7 @@ Xavier-SingleStream:
 Xavier-SingleStream:
     ssd-small: No accuracy results in PerformanceOnly mode.
 ```
-### Inference Only
+### Inference Only (Python)
 ```sh
 nvidia@nvidia:~/data/inference_results_v0.5/closed/NVIDIA (stereoboy)$ sh run_infer_xavier.sh 
 Unable to init server: Could not connect: Connection refused
