@@ -1,8 +1,9 @@
 
 ## Contents
 * [2020-01-07](#2020-01-07)
+
 ## 2020-01-07
-* performance mode only
+### Performance mode only (C++)
 ```sh
 root@35192637cbac:/inference_results_v0.5/closed/NVIDIA# sh run_harness.sh 
 [2020-01-07 12:03:52,643 main.py:291 INFO] Using config files: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json
@@ -96,7 +97,7 @@ GeforceRTX2080Ti-SingleStream:
 GeforceRTX2080Ti-SingleStream:
     ssd-small: No accuracy results in PerformanceOnly mode.
 ```
-* inference only
+### Inference Only (Python)
 ```sh
 root@35192637cbac:/inference_results_v0.5/closed/NVIDIA# sh run_infer_geforcertx2080ti.sh 
 [2020-01-07 12:26:52,944 infer.py:144 INFO] Running accuracy test...
