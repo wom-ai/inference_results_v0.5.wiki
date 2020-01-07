@@ -1,7 +1,6 @@
 ## Setup(!!Important!!)
 ```sh
 $ sudo nvpmodel -q
-[sudo] password for nvidia: 
 NV Fan Mode:quiet
 NV Power Mode: MAXN
 0
