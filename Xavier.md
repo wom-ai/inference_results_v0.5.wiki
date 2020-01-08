@@ -6,8 +6,35 @@ NV Power Mode: MAXN
 0
 ```
 ## Contents
+* [Overview](#overview)
 * [2020-01-07](#2020-01-07)
 
+## Overview
+* QPS(Query Per Second)
+
+* [Power Mode](https://www.jetsonhacks.com/2018/10/07/nvpmodel-nvidia-jetson-agx-xavier-developer-kit/)
+  * Modes
+
+   |  0  |  1  |  2  |  3  |  4  |  5  |  6  |
+   | --- | --- | --- | --- | --- | --- | --- |
+   | MAXN | MODE_10W | MODE_15W	| MODE_30W _ALL | MODE_30W _6CORE | MODE_30W _4CORE | MODE_30W _2CORE |
+
+  * Command
+  ```sh
+  sudo nvpmodel -m 0
+  ```
+
+  |     | MAXN (8Core) | MODE_10W (2Core) | MODE_15W (4Core) | MODE_30W_6CORE | MODE_30_2CORE |
+  | --- | --- | --- | --- | --- | --- |
+  | QPS w/ loadgen overhead | 662.56 |211.59 | 368.99 | 473.68 | 473.93 |
+  | QPS w/o loadgen overhead | 669.99 | 212.80 | 371.46 | 477.80 | 477.82 | 
+  | **Memory Maximal Frequency (MHz)** | 2133 | 1066 | 1333 | 1600 | 1600 |
+
+* Graphical Env (e.g. GNOME Desktop Window Env) does not affect the performance
+  ```sh
+  $ systemctl set-default multi-user.target // into TEXT mode
+  $ systemctl set-default graphical.target // into GRAPHICAL Mode
+  ```
 ## 2020-01-07
 ### Performance Only (C++)
 ```sh
