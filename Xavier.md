@@ -1,5 +1,6 @@
-## Setup(!!Important!!)
+## !!Notice!!
 ```sh
+Check the current power mode status
 $ sudo nvpmodel -q
 NV Fan Mode:quiet
 NV Power Mode: MAXN
