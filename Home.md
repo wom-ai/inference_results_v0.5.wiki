@@ -28,6 +28,11 @@ https://github.com/mlperf/inference_results_v0.5/tree/master/closed/NVIDIA
   ```
 
 ## Trouble Shootings
+### Preprocess
+```sh
+python3 scripts/preprocess_data.py --data_dir="$$DATA_DIR" --output_dir="$$PREPROCESSED_DATA_DIR" --benchmark=ssd-small
+```
+### libcublas10 initialization failed
 ```
 downgrade libcublas10 == 10.1.105
 ```
