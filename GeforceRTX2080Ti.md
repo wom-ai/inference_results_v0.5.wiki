@@ -4,8 +4,62 @@
 * [2020-01-07](#2020-01-07)
 
 ## 2020-01-10
-### FP32 Inference Only (Python)
+
+### FP32 Performance mode only (C++)
+* Unfortunately NVIDIA C++ harness code does not support float32
+```sh
+# sh run_harness.sh 
+[2020-01-10 07:49:41,536 main.py:291 INFO] Using config files: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json
+[2020-01-10 07:49:41,537 __init__.py:142 INFO] Parsing config file measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json ...
+[2020-01-10 07:49:41,537 main.py:295 INFO] Processing config "GeforceRTX2080Ti_ssd-small_SingleStream"
+[2020-01-10 07:49:41,537 main.py:111 INFO] Running harness for ssd-small benchmark in SingleStream scenario...
+{'gpu_batch_size': 1, 'gpu_single_stream_expected_latency_ns': 1621000, 'input_dtype': 'float32', 'input_format': 'linear', 'map_path': 'data_maps/coco/val_map.txt', 'precision': 'float32', 'tensor_path': '${PREPROCESSED_DATA_DIR}/coco/val2017/SSDMobileNet/float32_linear', 'use_graphs': False, 'system_id': 'GeforceRTX2080Ti', 'scenario': 'SingleStream', 'benchmark': 'ssd-small', 'config_name': 'GeforceRTX2080Ti_ssd-small_SingleStream', 'test_mode': 'PerformanceOnly', 'log_dir': '/mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/build/logs/2020.01.10-07.49.41'}
+[2020-01-10 07:49:41,539 __init__.py:42 INFO] Running command: ./build/bin/harness_default --plugins="build/plugins/NMSOptPlugin/libnmsoptplugin.so" --logfile_outdir="/mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/build/logs/2020.01.10-07.49.41/GeforceRTX2080Ti/ssd-small/SingleStream" --logfile_prefix="mlperf_log_" --test_mode="PerformanceOnly" --use_graphs=false --gpu_batch_size=1 --map_path="data_maps/coco/val_map.txt" --tensor_path="${PREPROCESSED_DATA_DIR}/coco/val2017/SSDMobileNet/float32_linear" --gpu_engines="./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-float32.plan" --performance_sample_count=256 --max_dlas=0 --single_stream_expected_latency_ns=1621000 --mlperf_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/mlperf.conf" --user_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/user.conf" --scenario SingleStream --model ssd-small --response_postprocess coco
+&&&& RUNNING Default_Harness # ./build/bin/harness_default
+[I] mlperf.conf path: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/mlperf.conf
+[I] user.conf path: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/user.conf
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[I] Device:0: ./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-float32.plan has been successfully loaded.
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[I] Creating batcher thread: 0 EnableBatcherThreadPerDevice: false
+Starting warmup. Running for a minimum of 5 seconds.
+Finished warmup. Ran for 5.01566s.
+F0110 07:49:48.296392  1091 qsl.hpp:145] Check failed: fs Unable to open: /mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/build/preprocessed_data/coco/val2017/SSDMobileNet/float32_linear/000000108503.jpg.npy
+*** Check failure stack trace: ***
+    @     0x7f2d1c656362  google::LogMessage::Fail()
+    @     0x7f2d1c6562aa  google::LogMessage::SendToLog()
+    @     0x7f2d1c655beb  google::LogMessage::Flush()
+    @     0x7f2d1c659066  google::LogMessageFatal::~LogMessageFatal()
+    @     0x56179020b39f  qsl::SampleLibrary::LoadSamplesToRam()
+    @     0x5617902932a3  mlperf::loadgen::RunPerformanceMode<>()
+    @     0x56179027d512  mlperf::StartTest()
+    @     0x561790205e95  doInference()
+    @     0x56179020388f  main
+    @     0x7f2d0e3cfb6b  __libc_start_main
+    @     0x561790203f9a  _start
+    @              (nil)  (unknown)
+Aborted (core dumped)
+Traceback (most recent call last):
+  File "code/main.py", line 327, in <module>
+    main()
+  File "code/main.py", line 319, in main
+    handle_run_harness(benchmark_name, benchmark_conf, need_gpu, need_dla)
+  File "code/main.py", line 141, in handle_run_harness
+    result = harness.run_harness()
+  File "/mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/code/common/harness.py", line 240, in run_harness
+    output = run_command(cmd, get_output=True)
+  File "/mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/code/common/__init__.py", line 58, in run_command
+    raise subprocess.CalledProcessError(ret, cmd)
+subprocess.CalledProcessError: Command './build/bin/harness_default --plugins="build/plugins/NMSOptPlugin/libnmsoptplugin.so" --logfile_outdir="/mnt/home/jylee/work2/mlperf/inference_results_v0.5/closed/NVIDIA/build/logs/2020.01.10-07.49.41/GeforceRTX2080Ti/ssd-small/SingleStream" --logfile_prefix="mlperf_log_" --test_mode="PerformanceOnly" --use_graphs=false --gpu_batch_size=1 --map_path="data_maps/coco/val_map.txt" --tensor_path="${PREPROCESSED_DATA_DIR}/coco/val2017/SSDMobileNet/float32_linear" --gpu_engines="./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-float32.plan" --performance_sample_count=256 --max_dlas=0 --single_stream_expected_latency_ns=1621000 --mlperf_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/mlperf.conf" --user_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/user.conf" --scenario SingleStream --model ssd-small --response_postprocess coco' returned non-zero exit status 134.
+Makefile:303: recipe for target 'run_harness' failed
+make: *** [run_harness] Error 1
+
 ```
+### FP32 Inference Only (Python)
+```sh
 # sh ./run_infer_geforcertx2080ti_fp32.sh 
 [2020-01-10 07:28:12,487 infer.py:144 INFO] Running accuracy test...
 [2020-01-10 07:28:12,487 infer.py:58 INFO] Running SSDMobileNet functionality test for engine [ ./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-float32.plan ] with batch size 1
