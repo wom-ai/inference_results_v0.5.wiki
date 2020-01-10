@@ -81,3 +81,16 @@ Unpacking libcublas10 (10.1.0.105-1) over (10.2.2.89-1) ...
 Setting up libcublas10 (10.1.0.105-1) ...
 Processing triggers for libc-bin (2.29-0ubuntu2) ...
 ```
+
+## FP32 inference for ssd-small
+* 
+```
+//set config for fp32
+cd measurements/GeforceRTX2080Ti/ssd-small
+rm ./Offline
+ln -s ./Offline_fp32 Offline
+rm ./SingleStream
+ln -s ./SingleStream_fp32 SingleStream
+//generete new engine for fp32
+make generate_engines RUN_ARGS="--benchmarks=ssd-small --scenarios=SingleStream"
+```
