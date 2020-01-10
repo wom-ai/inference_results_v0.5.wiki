@@ -25,7 +25,9 @@ https://github.com/mlperf/inference_results_v0.5/tree/master/closed/NVIDIA
   precision, while on Jetson Nano and Jetson TX2 the GPU was run with FP16 precision.  The Volta architecture GPU 
   with Tensor Cores in Jetson Xavier NX is capable of up to 12.3 TOPS of compute, while the module’s DLA engines 
   produce up to 4.5 TOPS each. 
-```
+  ```
 
 ## Trouble Shootings
+```
 downgrade libcublas10 == 10.1.105
+```
