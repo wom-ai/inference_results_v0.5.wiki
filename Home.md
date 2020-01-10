@@ -33,6 +33,51 @@ https://github.com/mlperf/inference_results_v0.5/tree/master/closed/NVIDIA
 python3 scripts/preprocess_data.py --data_dir="$$DATA_DIR" --output_dir="$$PREPROCESSED_DATA_DIR" --benchmark=ssd-small
 ```
 ### libcublas10 initialization failed
+* solution: downgrade libcublas-dev, libcublas10 == 10.1.x from 10.2.x
 ```
-downgrade libcublas10 == 10.1.105
+# apt-get install libcublas-dev=10.1.0.105-1
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following packages will be DOWNGRADED:
+  libcublas-dev
+0 upgraded, 0 newly installed, 1 downgraded, 0 to remove and 256 not upgraded.
+Need to get 39.9 MB of archives.
+After this operation, 1112 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64  libcublas-dev 10.1.0.105-1 [39.9 MB]
+Fetched 39.9 MB in 1s (39.1 MB/s)        
+debconf: unable to initialize frontend: Dialog
+debconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 76, <> line 1.)
+debconf: falling back to frontend: Readline
+dpkg: warning: downgrading libcublas-dev from 10.2.2.89-1 to 10.1.0.105-1
+(Reading database ... 23030 files and directories currently installed.)
+Preparing to unpack .../libcublas-dev_10.1.0.105-1_amd64.deb ...
+Unpacking libcublas-dev (10.1.0.105-1) over (10.2.2.89-1) ...
+Setting up libcublas-dev (10.1.0.105-1) ...
+
+# apt-get install libcublas10=10.1.0.105-1
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following package was automatically installed and is no longer required:
+  cuda-license-10-2
+Use 'apt autoremove' to remove it.
+The following packages will be DOWNGRADED:
+  libcublas10
+0 upgraded, 0 newly installed, 1 downgraded, 0 to remove and 257 not upgraded.
+Need to get 42.4 MB of archives.
+After this operation, 17.6 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64  libcublas10 10.1.0.105-1 [42.4 MB]
+Fetched 42.4 MB in 1s (34.1 MB/s)       
+debconf: unable to initialize frontend: Dialog
+debconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 76, <> line 1.)
+debconf: falling back to frontend: Readline
+dpkg: warning: downgrading libcublas10 from 10.2.2.89-1 to 10.1.0.105-1
+(Reading database ... 23030 files and directories currently installed.)
+Preparing to unpack .../libcublas10_10.1.0.105-1_amd64.deb ...
+Unpacking libcublas10 (10.1.0.105-1) over (10.2.2.89-1) ...
+Setting up libcublas10 (10.1.0.105-1) ...
+Processing triggers for libc-bin (2.29-0ubuntu2) ...
 ```
