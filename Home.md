@@ -101,8 +101,10 @@ ln -s ./SingleStream_fp32 SingleStream
 //generete new engine for fp32
 make generate_engines RUN_ARGS="--benchmarks=ssd-small --scenarios=SingleStream"
 ```
-
-## Geforce RTX 2080 Ti
+## Platforms
+* Cuda compute capability Table
+https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
+### Geforce RTX 2080 Ti
 ```sh
 # deviceQuery 
 deviceQuery Starting...
@@ -152,7 +154,7 @@ deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 10.1, CUDA Runtime Vers
 Result = PASS
 
 ```
-## Geforce GTX 1080 Ti
+### Geforce GTX 1080 Ti
 ```sh
 # deviceQuery 
 deviceQuery Starting...
