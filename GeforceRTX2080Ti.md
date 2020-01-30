@@ -130,7 +130,7 @@ DONE (t=0.32s).
 
 ```
 ## 2020-01-07
-### Performance mode only (C++)
+### INT8 CHW4 Performance mode only (C++)
 ```sh
 root@35192637cbac:/inference_results_v0.5/closed/NVIDIA# sh run_harness.sh 
 [2020-01-07 12:03:52,643 main.py:291 INFO] Using config files: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json
