@@ -1,10 +1,15 @@
 * [[Home]]
 * Performance Test
-  * SSD-Small
+  * SSD-Small (MobilenetV1)
     * [[GeforceRTX2080Ti]]
     * [[Xavier]]
       * [[Xavier SSD-Small SingleStream]]
     * [[GeforceGTX1080Ti]]
-  * SSD-Large
+  * SSD-Small (MobilenetV2)
+    * [[GeforceRTX2080Ti MobilenetV2]]
+    * [[Xavier MobilenetV2]]
+    * [[GeforceGTX1080Ti MobilenetV2]]
+  * SSD-Large (Res34)
     * [[GeforceRTX2080Ti SSD-Large]]
+    * [[Xavier SSD-Large]]
     * [[GeforceGTX1080Ti SSD-Large]]
