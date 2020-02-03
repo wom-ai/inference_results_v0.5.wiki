@@ -5,7 +5,7 @@
     * [[Xavier]]
       * [[Xavier SSD-Small SingleStream]]
     * [[GeforceGTX1080Ti]]
-  * SSD-Small (MobilenetV2)
+  * [[SSD-Small MobilenetV2]]
     * [[GeforceRTX2080Ti MobilenetV2]]
     * [[Xavier MobilenetV2]]
     * [[GeforceGTX1080Ti MobilenetV2]]
