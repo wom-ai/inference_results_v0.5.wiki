@@ -6,9 +6,9 @@
       * [[Xavier SSD-Small SingleStream]]
     * [[GeforceGTX1080Ti]]
   * [[SSD-Small SSDMobilenetV2]]
-    * [[GeforceRTX2080Ti MobilenetV2]]
-    * [[Xavier MobilenetV2]]
-    * [[GeforceGTX1080Ti MobilenetV2]]
+    * [[GeforceRTX2080Ti SSDMobilenetV2]]
+    * [[Xavier SSDMobilenetV2]]
+    * [[GeforceGTX1080Ti SSDMobilenetV2]]
   * SSD-Large (Res34)
     * [[GeforceRTX2080Ti SSD-Large]]
     * [[Xavier SSD-Large]]
