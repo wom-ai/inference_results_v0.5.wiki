@@ -161,3 +161,86 @@ GeforceRTX2080Ti-SingleStream:
 GeforceRTX2080Ti-SingleStream:
     ssd-small: Accuracy = 23.957, Threshold = 21.780. Accuracy test PASSED.
 ```
+
+### INT8 CHW4 Inference Only (Python)
+```sh
+# sh run_infer_geforcertx2080ti_int8_chw4.sh 
+[2020-02-04 08:05:41,176 infer.py:144 INFO] Running accuracy test...
+[2020-02-04 08:05:41,176 infer.py:58 INFO] Running SSDMobileNet functionality test for engine [ ./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-int8.plan ] with batch size 1
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - GridAnchor_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - NMS_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - Reorg_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - Region_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - Clip_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - LReLU_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - PriorBox_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - Normalize_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - RPROI_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - BatchedNMS_TRT
+[TensorRT] VERBOSE: Plugin Creator registration succeeded - FlattenConcat_TRT
+[TensorRT] WARNING: TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[TensorRT] VERBOSE: Deserialize required 1218964 microseconds.
+[2020-02-04 08:05:42,639 runner.py:38 INFO] Binding Input
+[2020-02-04 08:05:42,639 runner.py:38 INFO] Binding Postprocessor
+[TensorRT] WARNING: TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+loading annotations into memory...
+Done (t=0.39s)
+creating index...
+index created!
+[2020-02-04 08:05:43,058 infer.py:85 INFO] Running validation on 200 images. Please wait...
+[2020-02-04 08:05:43,071 infer.py:95 INFO] Batch 0 >> Inference time:  0.006978
+[2020-02-04 08:05:43,073 infer.py:95 INFO] Batch 1 >> Inference time:  0.001455
+[2020-02-04 08:05:43,076 infer.py:95 INFO] Batch 2 >> Inference time:  0.001454
+[2020-02-04 08:05:43,077 infer.py:95 INFO] Batch 3 >> Inference time:  0.001468
+[2020-02-04 08:05:43,080 infer.py:95 INFO] Batch 4 >> Inference time:  0.001462
+[2020-02-04 08:05:43,082 infer.py:95 INFO] Batch 5 >> Inference time:  0.001457
+[2020-02-04 08:05:43,084 infer.py:95 INFO] Batch 6 >> Inference time:  0.001449
+[2020-02-04 08:05:43,085 infer.py:95 INFO] Batch 7 >> Inference time:  0.001456
+[2020-02-04 08:05:43,087 infer.py:95 INFO] Batch 8 >> Inference time:  0.001463
+[2020-02-04 08:05:43,089 infer.py:95 INFO] Batch 9 >> Inference time:  0.001452
+
+...
+
+[2020-02-04 08:05:43,413 infer.py:95 INFO] Batch 180 >> Inference time:  0.001115
+[2020-02-04 08:05:43,414 infer.py:95 INFO] Batch 181 >> Inference time:  0.001124
+[2020-02-04 08:05:43,416 infer.py:95 INFO] Batch 182 >> Inference time:  0.001114
+[2020-02-04 08:05:43,418 infer.py:95 INFO] Batch 183 >> Inference time:  0.001123
+[2020-02-04 08:05:43,419 infer.py:95 INFO] Batch 184 >> Inference time:  0.001132
+[2020-02-04 08:05:43,421 infer.py:95 INFO] Batch 185 >> Inference time:  0.001131
+[2020-02-04 08:05:43,423 infer.py:95 INFO] Batch 186 >> Inference time:  0.001129
+[2020-02-04 08:05:43,425 infer.py:95 INFO] Batch 187 >> Inference time:  0.001127
+[2020-02-04 08:05:43,426 infer.py:95 INFO] Batch 188 >> Inference time:  0.001120
+[2020-02-04 08:05:43,428 infer.py:95 INFO] Batch 189 >> Inference time:  0.001125
+[2020-02-04 08:05:43,429 infer.py:95 INFO] Batch 190 >> Inference time:  0.001122
+[2020-02-04 08:05:43,431 infer.py:95 INFO] Batch 191 >> Inference time:  0.001122
+[2020-02-04 08:05:43,433 infer.py:95 INFO] Batch 192 >> Inference time:  0.001121
+[2020-02-04 08:05:43,434 infer.py:95 INFO] Batch 193 >> Inference time:  0.001124
+[2020-02-04 08:05:43,436 infer.py:95 INFO] Batch 194 >> Inference time:  0.001124
+[2020-02-04 08:05:43,437 infer.py:95 INFO] Batch 195 >> Inference time:  0.001130
+[2020-02-04 08:05:43,439 infer.py:95 INFO] Batch 196 >> Inference time:  0.001132
+[2020-02-04 08:05:43,441 infer.py:95 INFO] Batch 197 >> Inference time:  0.001130
+[2020-02-04 08:05:43,442 infer.py:95 INFO] Batch 198 >> Inference time:  0.001121
+[2020-02-04 08:05:43,444 infer.py:95 INFO] Batch 199 >> Inference time:  0.001116
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.53s).
+Accumulating evaluation results...
+DONE (t=0.45s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.271
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.393
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.294
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.023
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.228
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.606
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.239
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.296
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.297
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.028
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.237
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.656
+[2020-02-04 08:05:44,444 infer.py:139 INFO] Get mAP score = 0.271346 Target = 0.223860
+```
