@@ -1,6 +1,6 @@
 ## Contents
 * [2020-02-05](#2020-02-05)
-* [2020-02-04](#2020-02-04)
+* ~[2020-02-04](#2020-02-04)~ (Wrong Setup, Without Calibration)
 ## 2020-02-05
 ### INT8 CHW4 Performance (C++)
 ```sh
