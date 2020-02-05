@@ -2,6 +2,97 @@
 * [2020-02-05](#2020-02-05)
 * [2020-02-04](#2020-02-04)
 ## 2020-02-05
+### INT8 CHW4 Performance (C++)
+```sh
+[2020-02-05 10:44:27,377 main.py:293 INFO] Using config files: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json
+[2020-02-05 10:44:27,378 __init__.py:142 INFO] Parsing config file measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json ...
+[2020-02-05 10:44:27,378 main.py:297 INFO] Processing config "GeforceRTX2080Ti_ssd-small_SingleStream"
+[2020-02-05 10:44:27,378 main.py:113 INFO] Running harness for ssd-small benchmark in SingleStream scenario...
+[2020-02-05 10:44:27,380 __init__.py:42 INFO] Running command: ./build/bin/harness_default --plugins="build/plugins/NMSOptPlugin/libnmsoptplugin.so" --logfile_outdir="/work/mlperf/inference_results_v0.5/closed/NVIDIA/build/logs/2020.02.05-10.44.26/GeforceRTX2080Ti/ssd-small/SingleStream" --logfile_prefix="mlperf_log_" --test_mode="PerformanceOnly" --use_graphs=false --gpu_batch_size=1 --map_path="data_maps/coco/val_map.txt" --tensor_path="${PREPROCESSED_DATA_DIR}/coco/val2017/SSDMobileNet/int8_chw4" --gpu_engines="./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-int8.plan" --performance_sample_count=256 --max_dlas=0 --single_stream_expected_latency_ns=1621000 --mlperf_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/mlperf.conf" --user_conf_path="measurements/GeforceRTX2080Ti/ssd-small/SingleStream/user.conf" --scenario SingleStream --model ssd-small --response_postprocess coco
+{'gpu_batch_size': 1, 'gpu_single_stream_expected_latency_ns': 1621000, 'input_dtype': 'int8', 'input_format': 'chw4', 'map_path': 'data_maps/coco/val_map.txt', 'precision': 'int8', 'tensor_path': '${PREPROCESSED_DATA_DIR}/coco/val2017/SSDMobileNet/int8_chw4', 'use_graphs': False, 'system_id': 'GeforceRTX2080Ti', 'scenario': 'SingleStream', 'benchmark': 'ssd-small', 'config_name': 'GeforceRTX2080Ti_ssd-small_SingleStream', 'test_mode': 'PerformanceOnly', 'log_dir': '/work/mlperf/inference_results_v0.5/closed/NVIDIA/build/logs/2020.02.05-10.44.26'}
+&&&& RUNNING Default_Harness # ./build/bin/harness_default
+[I] mlperf.conf path: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/mlperf.conf
+[I] user.conf path: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/user.conf
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[I] Device:0: ./build/engines/GeforceRTX2080Ti/ssd-small/SingleStream/ssd-small-SingleStream-gpu-b1-int8.plan has been successfully loaded.
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[W] [TRT] TensorRT was linked against cuBLAS 10.2.0 but loaded cuBLAS 10.1.0
+[I] Creating batcher thread: 0 EnableBatcherThreadPerDevice: false
+Starting warmup. Running for a minimum of 5 seconds.
+Finished warmup. Ran for 5.00778s.
+================================================
+MLPerf Results Summary
+================================================
+SUT name : LWIS_Server
+Scenario : Single Stream
+Mode     : Performance
+90th percentile latency (ns) : 931613
+Result is : VALID
+  Min duration satisfied : Yes
+  Min queries satisfied : Yes
+
+================================================
+Additional Stats
+================================================
+QPS w/ loadgen overhead         : 1081.61
+QPS w/o loadgen overhead        : 1109.43
+
+Min latency (ns)                : 719319
+Max latency (ns)                : 12863516
+Mean latency (ns)               : 901366
+50.00 percentile latency (ns)   : 883980
+90.00 percentile latency (ns)   : 931613
+95.00 percentile latency (ns)   : 951528
+97.00 percentile latency (ns)   : 1062790
+99.00 percentile latency (ns)   : 1989117
+99.90 percentile latency (ns)   : 2421397
+
+================================================
+Test Parameters Used
+================================================
+samples_per_query : 1
+target_qps : 616.903
+target_latency (ns): 0
+max_async_queries : 1
+min_duration (ms): 60000
+max_duration (ms): 0
+min_query_count : 1024
+max_query_count : 0
+qsl_rng_seed : 3133965575612453542
+sample_index_rng_seed : 665484352860916858
+schedule_rng_seed : 3622009729038561421
+accuracy_log_rng_seed : 0
+accuracy_log_probability : 0
+print_timestamps : false
+performance_issue_unique : false
+performance_issue_same : false
+performance_issue_same_index : 0
+performance_sample_count : 256
+
+No warnings encountered during test.
+
+No errors encountered during test.
+Device Device:0 processed:
+  64898 batches of size 1
+  Memcpy Calls: 0
+  PerSampleCudaMemcpy Calls: 0
+  BatchedCudaMemcpy Calls: 64898
+&&&& PASSED Default_Harness # ./build/bin/harness_default
+[2020-02-05 10:45:34,314 main.py:144 INFO] Result: 90th percentile latency (ns) : 931613 and Result is : VALID
+
+======================= Perf harness results: =======================
+
+GeforceRTX2080Ti-SingleStream:
+    ssd-small: 90th percentile latency (ns) : 931613 and Result is : VALID
+
+
+======================= Accuracy results: =======================
+
+GeforceRTX2080Ti-SingleStream:
+    ssd-small: No accuracy results in PerformanceOnly mode.
+```
 ### INT8 CHW4 Accuracy (C++)
 ```sh
 [2020-02-05 10:45:34,850 main.py:293 INFO] Using config files: measurements/GeforceRTX2080Ti/ssd-small/SingleStream/config.json
