@@ -13,6 +13,10 @@
   * [[GeforceRTX2080Ti SSDLiteMobilenetV2]]
   * [[Xavier SSDLiteMobilenetV2]]
   * [[GeforceGTX1080Ti SSDLiteMobilenetV2]]
+* [[SSD-Small SSDInceptionV2]]
+  * [[GeforceRTX2080Ti SSDInceptionV2]]
+  * [[Xavier SSDInceptionV2]]
+  * [[GeforceGTX1080Ti SSDInceptionV2]]
 * SSD-Large (Res34)
   * [[GeforceRTX2080Ti SSD-Large]]
   * [[Xavier SSD-Large]]
