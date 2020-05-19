@@ -13,21 +13,21 @@
 | Accuracy         | 27.554% | 22.911% | 24.305% | 23.689% |
 
 ### Comparision along `batch_size`
-#### 01. SSD MobilenetV1 
+#### 01. ssd_mobilenet_v1_coco_2018_01_28 
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | - (0.59x ms) | - (0.84x ms) | - (1.0xx ms)    | - (1.5xx ms)|
 
-#### 02. ssd_inception_v2_coco_2018_01_28
+#### 02. ssdlite_mobilenet_v2_coco_2018_05_09
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | - (0.7xx ms) | - (0.89x ms) | - (1.3xx ms)    | - (1.9xx ms)|
 
-#### 02. ssd_inception_v2_coco_2018_01_28
+#### 03. ssd_inception_v2_coco_2018_01_28
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
