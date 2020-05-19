@@ -49,7 +49,7 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - ( ms) | - ( ms) | - ( ms)    | - ( ms)|
+| FPS (Latency)    | - (1.1xx ms) | - (1.5xx ms) | - (1.7xx ms)    | - (2.7xx ms)|
 
 #### 03. ssd_inception_v2_coco_2018_01_28
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
