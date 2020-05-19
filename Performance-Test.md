@@ -35,3 +35,25 @@
 | FPS (Latency)    | - (1.6xx ms) | - (2.2xx ms) | - (2.7xx ms)    | - (3.5xx ms)|
 
 ## Geforce GTX 1080 Ti
+
+### Comparision along `batch_size`
+#### 01. ssd_mobilenet_v1_coco_2018_01_28 
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - (0.8xx ms) | - (1.2xx ms) | - (1.6xx ms)    | - (2.3xx ms)|
+
+#### 02. ssdlite_mobilenet_v2_coco_2018_05_09
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - ( ms) | - ( ms) | - ( ms)    | - ( ms)|
+
+#### 03. ssd_inception_v2_coco_2018_01_28
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - ( ms) | - ( ms) | - ( ms)    | - ( ms)|
