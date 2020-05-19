@@ -12,11 +12,19 @@
 | FPS (Latency)    | 500.89 (1.996ms) | 1456.14 (0.68ms) | 667.89 (1.497ms)    | 1087.70 (0.919ms)|
 | Accuracy         | 27.554% | 22.911% | 24.305% | 23.689% |
 
-### SSD MobilenetV1 Comparision along `batch_size`
+### Comparision along `batch_size`
+#### 01. SSD MobilenetV1 
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (0.7xx ms) | - (0.8xx ms) | - (1.xxx ms)    | - (1.5xx ms)|
+| FPS (Latency)    | - (0.7xx ms) | - (0.84x ms) | - (1.0xx ms)    | - (1.5xx ms)|
+
+#### 02. ssd_inception_v2_coco_2018_01_28
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - (0.7xx ms) | - (0.89x ms) | - (1.3xx ms)    | - (1.9xx ms)|
 
 ## Geforce GTX 1080 Ti
