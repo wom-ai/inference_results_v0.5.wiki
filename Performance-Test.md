@@ -56,4 +56,4 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - ( ms) | - ( ms) | - ( ms)    | - ( ms)|
+| FPS (Latency)    | - (2.3xx ms) | - (3.5xx ms) | - (4.5xx ms)    | - (6.xxx ms)|
