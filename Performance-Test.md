@@ -10,7 +10,7 @@
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | 500.89 (1.996ms) | 1456.14 (0.68ms) | 667.89 (1.497ms)    | 1087.70 (0.919ms)|
-| Accuracy         | 27.554% | 22.911% | 24.305% | 23.689% |
+| Accuracy on coco val 2017 5k | 27.554% | 22.911% | 24.305% | 23.689% |
 
 ### Comparision along `batch_size`
 #### 01. ssd_mobilenet_v1_coco_2018_01_28 
