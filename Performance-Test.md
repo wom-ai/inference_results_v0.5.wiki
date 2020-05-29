@@ -1,14 +1,16 @@
 # Accuracy Comparision between Models
-|     | SSD Inception V2 | SSD MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
-| --- | --- | --- | --- | --- |
-| Accuracy on COCO test 2015 (81,434) | 22.0%[^1] | 19.3%[^1] | - | 22.1%[^2] |
-| Accuracy on COCO val 2017 (5,000) [^2]  | 27.554% | 22.911% | 24.305% | 23.689% |
+|     | SSD Inception V2 | SSD MobilenetV1 | SSDLite MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- | --- |
+| Accuracy on COCO test 2015 (81,434) | 22.0%[^1] | 19.3%[^1] | 22.2%[^2] | - | 22.1%[^2] |
+| Accuracy on COCO val 2017 (5,000) [^3]  | 27.554% | 22.911% | - | 24.305% | 23.689% |
 
 [^1]: based on the original paper
   * MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
+
 [^2]: based on the original paper
   * MobileNetV2: Inverted Residuals and Linear Bottlenecks
-[^2]: tested
+
+[^3]: tested
 
 # Performance Without Preprocessing for COCO 91 Classes
 
