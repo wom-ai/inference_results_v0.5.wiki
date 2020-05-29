@@ -3,7 +3,6 @@
 | --- | --- | --- | --- | --- | --- |
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
 | Accuracy on COCO test 2015 (81,434) | 22.0%[^1] 21.6%[^2] | 19.3%[^1] 18.8%[^2] | 22.2% [^3] | Nan | 22.1% [^3] |
-* Input Size 300x300
 
 [^1]: based on the original paper, MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 
