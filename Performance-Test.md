@@ -9,7 +9,7 @@
 | Input Size | 288x288 | 320x320 | 416x416 | 608x608 |
 | mAP[^0] | Nan (27%?) | 28.2%[^5] | 31.0%[^5] | 33.0%[^5] |
 
-[^0]: evaluated on COCO test 2015 (81,434 images)
+[^0]: evaluated on COCO test 2015 (81,434 images) https://www.tensorflow.org/datasets/catalog/coco
  
 [^1]: MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 
