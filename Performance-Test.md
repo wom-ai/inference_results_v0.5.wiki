@@ -5,6 +5,8 @@
 | Accuracy on COCO val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
 
 [^1]: based on Original Papers
+  * MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
+  * MobileNetV2: Inverted Residuals and Linear Bottlenecks
 
 # Performance Without Preprocessing for COCO 91 Classes
 
