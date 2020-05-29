@@ -4,10 +4,10 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
 | mAP[^0]| 22.0%[^1] 21.6%[^2] | 19.3%[^1] 18.8%[^2] | 22.2%[^3] | Nan | 22.1%[^3] |
 
-|     | YoloV3 |
-| --- | --- |
-| Input Size | 320x320 |
-| mAP | 28.2%[^4] |
+|     | YoloV3 | YoloV3 | YoloV3 | YoloV3
+| --- | --- | --- | --- | --- |
+| Input Size | 288x288 | 320x320 | 416x416 | 608x608 |
+| mAP | Nan | 28.2%[^5] | 31.0%[^5] | 33.0%[^5] |
 
 [^0]: evaluated on COCO test 2015 (81,434 images)
  
@@ -18,6 +18,9 @@
 [^3]: based on the original paper, MobileNetV2: Inverted Residuals and Linear Bottlenecks
 
 [^4]: based on the original paper, YOLOv3: An Incremental Improvement
+
+[^5] based on the original paper, YOLOv4: Optimal Speed and Accuracy of Object Detection
+
 # Performance Without Preprocessing for COCO 91 Classes
 
 ## Xavier
