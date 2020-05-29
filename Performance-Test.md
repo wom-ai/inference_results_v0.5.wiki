@@ -11,15 +11,15 @@
 
 [^0]: evaluated on COCO test 2015 (81,434 images)
  
-[^1]: based on the original paper, MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
+[^1]: MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 
-[^2]: based on the original paper, Speed/accuracy trade-offs for modern convolutional object detectors
+[^2]: Speed/accuracy trade-offs for modern convolutional object detectors
 
-[^3]: based on the original paper, MobileNetV2: Inverted Residuals and Linear Bottlenecks
+[^3]: MobileNetV2: Inverted Residuals and Linear Bottlenecks
 
-[^4]: based on the original paper, YOLOv3: An Incremental Improvement
+[^4]: YOLOv3: An Incremental Improvement
 
-[^5] based on the original paper, YOLOv4: Optimal Speed and Accuracy of Object Detection
+[^5]: YOLOv4: Optimal Speed and Accuracy of Object Detection
 
 # Performance Without Preprocessing for COCO 91 Classes
 
