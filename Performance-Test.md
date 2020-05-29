@@ -2,12 +2,14 @@
 |     | SSD Inception V2 | SSD MobilenetV1 | SSDLite MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
 | --- | --- | --- | --- | --- | --- |
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
-| Accuracy on COCO test 2015 (81,434) | 22.0% [^1] | 19.3% [^1] | 22.2% [^2] | - | 22.1% [^2] |
+| Accuracy on COCO test 2015 (81,434) | 22.0%[^1] 21.6%[^2] | 19.3%[^1] 18.8[^2] | 22.2% [^3] | - | 22.1% [^3] |
 * Input Size 300x300
 
 [^1]: based on the original paper, MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 
-[^2]: based on the original paper, MobileNetV2: Inverted Residuals and Linear Bottlenecks
+[^2]: based on the original paper, Speed/accuracy trade-offs for modern convolutional object detectors
+
+[^3]: based on the original paper, MobileNetV2: Inverted Residuals and Linear Bottlenecks
 
 # Performance Without Preprocessing for COCO 91 Classes
 
