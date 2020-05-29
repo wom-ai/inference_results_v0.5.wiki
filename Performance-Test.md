@@ -9,7 +9,7 @@
 | Input Size | 320x320 |
 | mAP | 28.2%[^4] |
 
-[^0]: evaluated on COCO test 2015 (81,434)
+[^0]: evaluated on COCO test 2015 (81,434 images)
  
 [^1]: based on the original paper, MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 
