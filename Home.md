@@ -27,12 +27,12 @@ https://github.com/mlperf/inference_results_v0.5/tree/master/closed/NVIDIA
   produce up to 4.5 TOPS each. 
   ```
 
-## Comparisions
+## Comparisions between `int8_chw4` and `fp32`
 ### GeforceRTX2080Ti + ssd-small (SSDMobileNet) + SingleStream
   |     | inference time | Accuracy |
   | --- | --- | --- |
-  | int8_chw4 | 0.65 - 0.75ms | mAP score = 0.295377 |
-  | fp32 | 1.6 ms| mAP score = 0.300559 |
+  | int8_chw4 | 0.65 - 0.75ms |
+  | fp32 | 1.6 ms|
 
 ## Trouble Shootings
 ### Preprocess
