@@ -103,7 +103,13 @@ make generate_engines RUN_ARGS="--benchmarks=ssd-small --scenarios=SingleStream"
 ```
 ## Platforms
 * Cuda compute capability Table
-https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
+  * https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
+
+* `deviceQuery` command
+  * https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#recommended-post
+
+* Persistence Mode
+  * https://forums.developer.nvidia.com/t/how-to-use-cli-to-set-memory-cpu-and-powerlimit-settings/56553
 ### Geforce RTX 2080 Ti
 ```sh
 # deviceQuery 
