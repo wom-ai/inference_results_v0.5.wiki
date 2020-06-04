@@ -60,6 +60,15 @@
 
 ## Geforce GTX 1080 Ti
 
+### Comparision between Models
+|     | SSD Inception V2 | SSD MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | 385.31 (2.595ms) | 842.59 (1.186ms) | 514.85 (1.942ms)    | 733.56 (1.363ms)|
+| mAP on coco val 2017 (5,000)  | 27.664% | 22.908% | 24.434% | 23.725% |
+
 ### Comparision along `batch_size`
 #### 01. ssd_mobilenet_v1_coco_2018_01_28 
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
