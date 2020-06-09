@@ -1,3 +1,9 @@
+# Contents
+* [Accuracy Comparision between Models](#accuracy-comparision-between-models)
+* [Performance Without Preprocessing for COCO 91 Classes](#performance-without-preprocessing-for-coco-91-classes)
+* [Performance Without Preprocessing for Ball](#performance-without-preprocessing-for-ball)
+
+
 # Accuracy Comparision between Models
 |     | SSD Inception V2 | SSD MobilenetV1 | SSDLite MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
 | --- | --- | --- | --- | --- | --- |
@@ -98,3 +104,13 @@
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | - (2.3xx ms) | - (3.5xx ms) | - (4.5xx ms)    | - (6.xxx ms)|
+
+# Performance Without Preprocessing for Ball
+## Geforce RTX 2080 Ti
+### Comparision between Models
+|     | - | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - (- ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
