@@ -2,12 +2,12 @@
 * [Accuracy Comparision between Models](#accuracy-comparision-between-models)
 * [Performance Without Preprocessing for COCO 91 Classes](#performance-without-preprocessing-for-coco-91-classes)
   * [Xavier](#xavier)
-  * [Geforce RTX 2080 Ti](##geforce-rtx-2080-ti)
-  * [Geforce GTX 1080 Ti](##geforce-gtx-1080-ti)
+  * [Geforce RTX 2080 Ti](#geforce-rtx-2080-ti)
+  * [Geforce GTX 1080 Ti](#geforce-gtx-1080-ti)
 * [Performance Without Preprocessing for Ball](#performance-without-preprocessing-for-ball)
   * [Xavier](#xavier-1)
-  * [Geforce RTX 2080 Ti](##geforce-rtx-2080-ti-1)
-  * [Geforce GTX 1080 Ti](##geforce-gtx-1080-ti-1)
+  * [Geforce RTX 2080 Ti](#geforce-rtx-2080-ti-1)
+  * [Geforce GTX 1080 Ti](#geforce-gtx-1080-ti-1)
 # Accuracy Comparision between Models
 |     | SSD Inception V2 | SSD MobilenetV1 | SSDLite MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
 | --- | --- | --- | --- | --- | --- |
