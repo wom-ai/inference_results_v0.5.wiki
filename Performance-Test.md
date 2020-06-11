@@ -45,7 +45,7 @@
 
 ## Geforce RTX 2080 Ti
 
-### Comparision between Models
+### Comparision between Models (2020-02-04)
 |     | SSD Inception V2 | SSD MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
 | --- | --- | --- | --- | --- |
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
@@ -55,12 +55,12 @@
 | mAP on coco val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
 
 ### Comparision along `batch_size`
-#### 01. ssd_mobilenet_v1_coco_2018_01_28 
+#### 01. ssd_mobilenet_v1_coco_2018_01_28 (2020-06-11)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (0.59x ms) | - (0.84x ms) | - (1.0xx ms)    | - (1.5xx ms)|
+| FPS (Latency)    | 1392.17 (0.718 ms) | 1163.38 (0.859 ms) | 949.595 (1.053 ms)    | 668.80 (1.495 ms)|
 
 #### 02. ssdlite_mobilenet_v2_coco_2018_05_09
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
