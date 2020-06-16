@@ -62,12 +62,12 @@
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | 1392.17 (0.718 ms) | 1163.38 (0.859 ms) | 949.595 (1.053 ms)    | 668.80 (1.495 ms)|
 
-#### 02. ssdlite_mobilenet_v2_coco_2018_05_09
+#### 02. ssdlite_mobilenet_v2_coco_2018_05_09 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (0.7xx ms) | - (0.89x ms) | - (1.3xx ms)    | - (1.9xx ms)|
+| FPS (Latency)    | 1083.37 (0.923 ms) | 947.97 (1.054 ms) | 773.55 (1.292 ms)    | 547.395 (1.826 ms)|
 
 #### 03. ssd_inception_v2_coco_2018_01_28
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
