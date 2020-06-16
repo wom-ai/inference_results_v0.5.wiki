@@ -36,12 +36,27 @@
 ## Xavier
 
 ### Comparision along `batch_size`
-#### 01. ssd_mobilenet_v1_coco_2018_01_28 
+#### 01. ssd_mobilenet_v1_coco_2018_01_28 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (x ms) | - (x ms) | - (x ms)    | - (x ms)|
+| FPS (Latency)    | x (x ms) | x (X ms) | x (X ms)    | x (x ms)|
+
+#### 02. ssdlite_mobilenet_v2_coco_2018_05_09 (2020-06-16)
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | x (x ms) | x (x ms) | x (x ms)    | x (x ms)|
+
+#### 03. ssd_inception_v2_coco_2018_01_28 (2020-06-16)
+|     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
+| --- | --- | --- | --- | --- |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | x (x ms) | x (x ms) | x (x ms)    | x (x ms)|
+
 
 ## Geforce RTX 2080 Ti
 
@@ -69,7 +84,7 @@
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | 1083.37 (0.923 ms) | 947.97 (1.054 ms) | 773.55 (1.292 ms)    | 547.395 (1.826 ms)|
 
-#### 03. ssd_inception_v2_coco_2018_01_28
+#### 03. ssd_inception_v2_coco_2018_01_28 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
