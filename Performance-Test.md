@@ -74,7 +74,7 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (1.6xx ms) | - (2.2xx ms) | - (2.7xx ms)    | - (3.5xx ms)|
+| FPS (Latency)    | 503.25 (1.987 ms) | 398.895 (2.506 ms) | 335.02 (2.984 ms)    | 262.31 (3.812 ms)|
 
 ## Geforce GTX 1080 Ti
 
