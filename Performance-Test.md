@@ -41,7 +41,7 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | x (x ms) | x (x ms) | x (x ms)    | x (x ms)|
+| FPS (Latency)    | 681.86 (1.466 ms) | 498.855 (2.004 ms) | 335.51 (2.980 ms)    | 202.64 (4.934 ms)|
 
 #### 02. ssdlite_mobilenet_v2_coco_2018_05_09 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
@@ -102,14 +102,14 @@
 | mAP on coco val 2017 (5,000)  | 27.664% | 22.908% | 24.434% | 23.725% |
 
 ### Comparision along `batch_size`
-#### 01. ssd_mobilenet_v1_coco_2018_01_28 
+#### 01. ssd_mobilenet_v1_coco_2018_01_28 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (0.8xx ms) | - (1.2xx ms) | - (1.6xx ms)    | - (2.3xx ms)|
+| FPS (Latency)    | 887.80 (1.126 ms) | 721.96 (1.385 ms) | 532.83 (1.876 ms)    | 388.29 (2.575 ms)|
 
-#### 02. ssdlite_mobilenet_v2_coco_2018_05_09
+#### 02. ssdlite_mobilenet_v2_coco_2018_05_09 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
