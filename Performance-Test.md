@@ -143,7 +143,7 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | 794.74 (1.258 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
+| FPS (Latency)    | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
 
 ## Geforce GTX 1080 Ti
 |     | - | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
