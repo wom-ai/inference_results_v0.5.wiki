@@ -55,7 +55,7 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | x (x ms) | x (x ms) | x (x ms)    | x (x ms)|
+| FPS (Latency)    | 195.40 (5.117 ms) | 141.21 (7.081 ms) | 92.02 (10.866 ms)    | 56.60 (17.665 ms)|
 
 ## Geforce RTX 2080 Ti
 
@@ -114,14 +114,14 @@
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (1.1xx ms) | - (1.5xx ms) | - (1.7xx ms)    | - (2.7xx ms)|
+| FPS (Latency)    | 757.02 (1.320 ms) | 610.96 (1.636 ms) | 482.04 (2.074 ms)    | 345.21 (2.896 ms)|
 
 #### 03. ssd_inception_v2_coco_2018_01_28
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
 | --- | --- | --- | --- | --- |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (2.3xx ms) | - (3.5xx ms) | - (4.5xx ms)    | - (6.xxx ms)|
+| FPS (Latency)    | 381.81 (2.619 ms) | 276.95 (3.610 ms) | 216.25 (4.624 ms)    | 155.96 (6.411 ms)|
 
 # Performance Without Preprocessing for Ball
 ## Xavier
