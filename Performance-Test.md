@@ -35,6 +35,15 @@
 
 ## Xavier
 
+### Comparision between Models (2020-06-22)
+|     | SSD Inception V2 | SSD MobilenetV1 | SSD MobilenetV2 | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | 195.40 (5.117 ms) | 681.86 (1.466 ms) | x (x ms)    | 487.60 (2.050 ms)|
+| mAP on coco val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
+
 ### Comparision along `batch_size`
 #### 01. ssd_mobilenet_v1_coco_2018_01_28 (2020-06-16)
 |     | batch_size=1 | batch_size=2 | batch_size=4 | batch_size=8 |
