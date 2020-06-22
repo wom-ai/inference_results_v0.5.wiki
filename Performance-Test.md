@@ -41,7 +41,7 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | 195.40 (5.117 ms) | 681.86 (1.466 ms) | x (x ms)    | 487.60 (2.050 ms)|
+| FPS (Latency)    | 195.40 (5.117 ms) | 681.86 (1.466 ms) | 285.04 (3.508 ms)    | 487.60 (2.050 ms)|
 | mAP on coco val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
 
 ### Comparision along `batch_size`
