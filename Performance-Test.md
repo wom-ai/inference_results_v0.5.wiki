@@ -134,7 +134,13 @@
 
 # Performance Without Preprocessing for Ball
 ## Xavier
-### Comparision between Models
+### Comparision between Models (2020-06-23)
+|     | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| FPS (Latency)    | - (- ms) | 656.25 (1.523 ms) | - (- ms)    | - (- ms)|
 
 ## Geforce RTX 2080 Ti
 ### Comparision between Models
@@ -146,9 +152,10 @@
 | FPS (Latency)    | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
 
 ## Geforce GTX 1080 Ti
+### Comparision between Models
 |     | - | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
 | --- | --- | --- | --- | --- |
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| FPS (Latency)    | - (- ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
+| FPS (Latency)    | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
