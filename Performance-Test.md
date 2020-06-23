@@ -42,6 +42,7 @@
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | FPS (Latency)    | 195.40 (5.117 ms) | 681.86 (1.466 ms) | 285.04 (3.508 ms)    | 487.60 (2.050 ms)|
+| kernel_size in box_predictor | 3 | 1 | 3 | 3 |
 | mAP on coco val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
 
 ### Comparision along `batch_size`
@@ -74,6 +75,7 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 3 | 1 | 3 | 3 |
 | FPS (Latency)    | 500.89 (1.996ms) | 1456.14 (0.68ms) | 667.89 (1.497ms)    | 1087.70 (0.919ms)|
 | mAP on coco val 2017 (5,000)  | 27.554% | 22.911% | 24.305% | 23.689% |
 
@@ -140,6 +142,7 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 3 | 3 | - | 3 |
 | FPS (Latency)    | - (- ms) | 656.25 (1.523 ms) | - (- ms)    | - (- ms)|
 
 ## Geforce RTX 2080 Ti
@@ -149,6 +152,7 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 3 | 3 | - | 3 |
 | FPS (Latency)    | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
 
 ## Geforce GTX 1080 Ti
@@ -158,4 +162,5 @@
 | Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 3 | 3 | - | 3 |
 | FPS (Latency)    | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
