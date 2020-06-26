@@ -137,30 +137,30 @@
 # Performance Without Preprocessing for Ball
 ## Xavier
 ### Comparision between Models (2020-06-23)
-|     | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
-| --- | --- | --- | --- | --- |
-| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
-| Platform | TRT | TRT | TRT | TRT |
-| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| kernel_size in box_predictor | 3 | 3 | - | 3 |
-| FPS (Latency)    | 425.38 (2.350 ms) | 656.25 (1.523 ms) | - (- ms)    | 500.60 (1.997 ms)|
+|     | SSD MobilenetV1 | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 1 | 3 | 3 | - | 3 |
+| FPS (Latency)    | - (- ms)    | 425.38 (2.350 ms) | 656.25 (1.523 ms) | - (- ms)    | 500.60 (1.997 ms)|
 
 ## Geforce RTX 2080 Ti
 ### Comparision between Models
-|     | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
-| --- | --- | --- | --- | --- |
-| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
-| Platform | TRT | TRT | TRT | TRT |
-| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| kernel_size in box_predictor | 3 | 3 | - | 3 |
-| FPS (Latency)    | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
+|     | SSD MobilenetV1 | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 1 | 3 | 3 | - | 3 |
+| FPS (Latency)    | - (- ms) | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
 
 ## Geforce GTX 1080 Ti
 ### Comparision between Models
-|     | - | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
-| --- | --- | --- | --- | --- |
-| Input Size | 300x300 | 300x300 | 300x300 | 300x300 |
-| Platform | TRT | TRT | TRT | TRT |
-| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
-| kernel_size in box_predictor | 3 | 3 | - | 3 |
-| FPS (Latency)    | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
+|     | SSD MobilenetV1 | SSD MobilenetV1 | SSDLite MobilenetV1 | - | SSDLite MobilenetV2 |
+| --- | --- | --- | --- | --- | --- |
+| Input Size | 300x300 | 300x300 | 300x300 | 300x300 | 300x300 |
+| Platform | TRT | TRT | TRT | TRT | TRT |
+| Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
+| kernel_size in box_predictor | 1 | 3 | 3 | - | 3 |
+| FPS (Latency)    | - (- ms) | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
