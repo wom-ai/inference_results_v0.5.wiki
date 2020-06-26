@@ -143,7 +143,7 @@
 | Platform | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | kernel_size in box_predictor | 3 | 3 | - | 3 |
-| FPS (Latency)    | - (- ms) | 656.25 (1.523 ms) | - (- ms)    | 500.60 (1.997 ms)|
+| FPS (Latency)    | 425.38 (2.350 ms) | 656.25 (1.523 ms) | - (- ms)    | 500.60 (1.997 ms)|
 
 ## Geforce RTX 2080 Ti
 ### Comparision between Models
