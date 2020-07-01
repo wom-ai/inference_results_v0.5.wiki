@@ -163,4 +163,4 @@
 | Platform | TRT | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | kernel_size in box_predictor | 1 | 3 | 3 | - | 3 |
-| FPS (Latency)    | - (- ms) | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
+| FPS (Latency)    | 1061.08 (0.942 ms) | 666.44 (1.500 ms) | 1050.48 (0.951 ms) | - (- ms)    | 755.02 (1.324 ms)|
