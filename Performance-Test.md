@@ -153,7 +153,7 @@
 | Platform | TRT | TRT | TRT | TRT | TRT |
 | Format | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 | INT8 CHW4 |
 | kernel_size in box_predictor | 1 | 3 | 3 | - | 3 |
-| FPS (Latency)    | - (- ms) | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
+| FPS (Latency)    | 1754.52 (0.569 ms) | 797.24 (1.254 ms) | 1653.78 (0.604 ms) | - (- ms)    | 1100.42 (0.908 ms)|
 
 ## Geforce GTX 1080 Ti
 ### Comparision between Models
