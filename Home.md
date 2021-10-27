@@ -108,7 +108,12 @@ make generate_engines RUN_ARGS="--benchmarks=ssd-small --scenarios=SingleStream"
 
 * `deviceQuery` command
   * https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#recommended-post
-
+  ```
+  $ apt install cuda-samples-XX-X
+  $ cd /usr/local/cuda/samples
+  $ make
+  $ ./bin/x86_64/linux/release/deviceQuery
+  ```
 * Persistence Mode
   * https://forums.developer.nvidia.com/t/how-to-use-cli-to-set-memory-cpu-and-powerlimit-settings/56553
 ### Geforce RTX 2080 Ti
