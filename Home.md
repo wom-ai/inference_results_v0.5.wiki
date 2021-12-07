@@ -7,6 +7,8 @@ https://github.com/mlperf/inference_results_v0.5
 * Specification
   * TRT6.0.1
     * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-6.html#rel_6-0-1
+    * Graphic Surgeon
+       * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-601/tensorrt-api/python_api/graphsurgeon/graphsurgeon.html#static-graph
   * tensorflow==1.13.1
 
 ## References
