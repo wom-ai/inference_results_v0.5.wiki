@@ -4,6 +4,11 @@ https://github.com/mlperf/inference_results_v0.5
 # MLPerf5.0 for NVIDIA
 * https://mlperf.org/inference-results/
 * https://github.com/mlperf/inference_results_v0.5/tree/master/closed/NVIDIA
+* Specification
+  * TRT6.0.1
+    * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-6.html#rel_6-0-1
+  * tensorflow==1.13.1
+
 ## References
 * devblog article about MLPerf 5.0 and TensorRT ([Link](https://devblogs.nvidia.com/nvidia-mlperf-v05-ai-inference/))
   * SSD-MobileNetV1 300x300
