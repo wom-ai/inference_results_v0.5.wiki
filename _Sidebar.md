@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Manual]]
 ### [[Performance Test]]
 * SSD-Small (MobilenetV1)
   * [[Xavier]]
