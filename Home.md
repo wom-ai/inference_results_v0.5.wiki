@@ -11,6 +11,9 @@ https://github.com/mlperf/inference_results_v0.5
        * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-601/tensorrt-api/python_api/graphsurgeon/graphsurgeon.html#static-graph
   * tensorflow==1.13.1
 
+* DEVELOPER BLOG: MLPerf Inference: NVIDIA Innovations Bring Leading Performance
+  * https://developer.nvidia.com/blog/nvidia-mlperf-v05-ai-inference/
+    ![](https://developer-blogs.nvidia.com/wp-content/uploads/2019/11/MLPerf-1.png)
 ## References
 * devblog article about MLPerf 5.0 and TensorRT ([Link](https://devblogs.nvidia.com/nvidia-mlperf-v05-ai-inference/))
   * SSD-MobileNetV1 300x300
